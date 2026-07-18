@@ -1,0 +1,485 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a53131">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="backgroundMusic" src="sound.mp3" loop preload="auto"></audio>
+  <main>
+    <section class="screen first-loader active" id="firstLoader" aria-label="Loading awal">
+      <div class="quiet-mark" aria-hidden="true"></div>
+    </section>
+
+    <section class="screen password-screen" id="passwordScreen" aria-label="Password">
+      <div class="password-layout">
+        <figure class="polaroid">
+          <div class="photo" id="passwordPhotoFrame">
+            <video class="password-photo" id="passwordPhoto" autoplay muted loop playsinline preload="metadata" aria-label="Video ulang tahun"></video>
+            <div class="photo-fallback" aria-hidden="true">
+              <span class="curtain"></span>
+              <span class="person"></span>
+              <span class="cake-plate"></span>
+              <span class="photo-flame"></span>
+              <span class="photo-flame"></span>
+              <span class="photo-flame"></span>
+              <span class="photo-flame"></span>
+            </div>
+          </div>
+          <figcaption class="caption script" id="polaroidCaption">Happy Birthday, Ayy!</figcaption>
+        </figure>
+
+        <div class="keypad-panel">
+          <div class="lock-icon" aria-hidden="true">🔒</div>
+          <div class="mini-label">DAY 1 IN DUNIA</div>
+          <div class="pin-dots" id="pinDots" aria-label="Kode password"></div>
+          <div class="keypad" id="keypad" aria-label="Keypad angka"></div>
+          <p class="error" id="errorText" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen date-reveal-screen" id="dateRevealScreen" aria-label="Tanggal ulang tahun">
+      <div class="date-fireworks" id="dateFireworks" aria-hidden="true"></div>
+      <div class="date-burst" id="dateBurst" aria-hidden="true"></div>
+      <div class="date-reveal-text" id="dateRevealText">18/07/06</div>
+    </section>
+
+    <section class="screen birthday-loader" id="birthdayLoader" aria-label="Loading birthday">
+      <span class="sticker s1">🎀</span>
+      <span class="sticker s2">⭐</span>
+      <span class="sticker s3">🌙</span>
+      <span class="sticker s4">💌</span>
+      <span class="sticker s5">🎉</span>
+      <span class="sticker s6">🌸</span>
+      <div class="loader-card">
+        <p class="hello script">Hey My pacalll 🎉</p>
+        <div class="cake-emoji" aria-hidden="true">🎂</div>
+        <p class="loading-title">Loading your birthday surprise...</p>
+        <div class="progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <section class="screen envelope-screen" id="envelopeScreen" aria-label="Amplop ulang tahun">
+      <div class="envelope-card">
+        <h1 class="envelope-title script">Happy Birthday!<br><span id="envelopeName">Bubo</span></h1>
+        <button class="envelope-button" id="envelopeButton" type="button" aria-label="Buka amplop">
+          <span class="seal">✦</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen hero-screen" id="heroScreen" aria-label="Hero birthday">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="date-mini" id="dateMini">18/07/2006</div>
+        <h2 class="hero-title script" id="heroTitle">Happy Birthday Baby! 🎉</h2>
+        <p class="hero-subtitle" id="heroSubtitle">I hope this little gift will make you happy. This gift is like our love, thoughtful, unique and made just for you.</p>
+        <button class="soft-button" id="readLetterButton" type="button">💌 Read Your Letter</button>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen" aria-label="Surat ulang tahun">
+      <div class="letter-wrap">
+        <article class="letter-paper">
+          <h2>HAPPY Birthday<span class="script">Sayanggnyaa Akuu</span></h2>
+          <div class="letter-scroll">
+            <p>Anak yang lugu, anggunly, baikk, lemah lembut, sangatt pintarr sekaliii, itulah yang akuu liatt saat awall somat dannn sangattt aktiffff pakkee bangettt dariii awall yang bercandaan bahkann ngejodoh jodohin kamu sama rrs11 karnaa yaa pandangan akuu cocokk bet ni Couple goals, ehhh malahh akuu sendiri yang kepincut sama kamuu sampee jadian akuu gaa espekk sii wanita secantik kamuu mauu nerimaa akuu yanggg ihhhh ahhh ehhh gitulahh pokoknyaaa</p>
+            <p>Kaloo katanyasii kata diaa diaaa anaknyaa introvert HAHAHAHAHAAA... Introprettt yang ada bukan introvert hahahaa.. sayanggg Makasuuu yaaa udahh mauu maafin akuu yang kaadang hal yang mungkin ga pantes untuk di cemburuin malah aku cemburuin sampe kamu ngerasa gaenak dll sama akuuu. please jangan ada rasa ga enakan sama akuu yaa sayang jangan ada gap yang ngebuat kamu ga nyaman L0v3 Y0U Sayang ❤❤❤ </p>
+            <p>Seneng bangettt rasanyaa punyaa pacarr kayakk kamuuu. tetap jadi wanitaa yang hyper aktif yaa dalam segala kondisi makasii jugaa klo ada apa apa kamu pasti bilang sama akuuuu makasiiiCAYANGGG ❤</p>
+            <p>Happy birthday Sayang acuu, My pacall, My luve luve ♡</p>
+          </div>
+          <div class="signature script"> tertanda tangan saepudin</div>
+          <button class="surprise-button" id="surpriseButton" type="button">top here for a surprise 🎂</button>
+        </article>
+        <div class="photo-strip" aria-hidden="true">
+            <div class="strip-photo" style="--bg: url('ptstdio.png');"></div>
+            <div class="strip-photo" style="--bg: url('6.jpg');"></div>
+            <div class="strip-photo" style="--bg: url('2.jpg');"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen video-screen" id="videoScreen" aria-label="Video surprise">
+      <div class="video-frame">
+        <video id="surpriseVideo" playsinline preload="metadata"></video>
+        <button class="video-skip" id="videoSkipButton" type="button">Lewati Video</button>
+      </div>
+    </section>
+
+    <section class="screen wish-screen" id="wishScreen" aria-label="Make a wish">
+      <div class="make-wish">
+        <p class="wish-description">Doa dalam hati untuk segala harapanmu, lalu klik tombolnya.</p>
+        <div class="cartoon-cake" aria-hidden="true">
+          <span class="candle"></span>
+          <span class="candle"></span>
+          <span class="candle"></span>
+          <span class="cake-body"></span>
+          <span class="cake-smile"></span>
+        </div>
+        <button class="blow-candle-button" id="blowCandleButton" type="button" disabled>Tiup Lilin</button>
+      </div>
+      <button class="wish-orb" id="wishOrb" type="button" aria-label="Putar ulang ucapan doa"></button>
+    </section>
+
+    <section class="screen final-screen" id="finalScreen" aria-label="Final birthday">
+      <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+      <div class="cartoon-cake final-cake candles-out" aria-hidden="true">
+        <span class="candle"></span>
+        <span class="candle"></span>
+        <span class="candle"></span>
+        <span class="cake-body"></span>
+        <span class="cake-smile"></span>
+      </div>
+    </section>
+
+    <section class="screen ending-video-screen" id="endingVideoScreen" aria-label="Video penutup">
+      <div class="video-frame">
+        <video id="endingVideo" src="end.mp4" playsinline preload="auto"></video>
+      </div>
+    </section>
+
+    <section class="screen black-screen" id="blackScreen" aria-label="Layar hitam"></section>
+  </main>
+
+  <script>
+    const surprise = {
+      name: "Ayy",
+      nickname: "Sayangggnya mingyu ❤",
+      password: "180706",
+      dateText: "18/07/06",
+      passwordPhoto: "giv.mp4",
+      surpriseVideo: "salep (1).mp4",
+      landscapePhoto: "",
+      heroTitle: "Happy Birthday Sayangggg! 🎉",
+      heroSubtitle: "Aku harap hadiah kecil ini yang enggaa seberapaa iniii membuatmu bahagia yaa sayanggg ❤❤❤.",
+      bubbleWishes: [
+        "Happy Birthday, Dear Love",
+        "Semoga sehat selalu",
+        "Semoga semua mimpimu pelan-pelan jadi nyata",
+        "Tetap jadi kamu yang baik, sabar, dan hyper aktifff",
+        "Semoga harimu penuh tawa",
+        "I proud of you sayang dan yang pasti abah dan mama juga pasti bangga sama kamu yang sekarang.",
+      ]
+    };
+
+    const screens = {
+      firstLoader: document.getElementById("firstLoader"),
+      password: document.getElementById("passwordScreen"),
+      dateReveal: document.getElementById("dateRevealScreen"),
+      birthdayLoader: document.getElementById("birthdayLoader"),
+      envelope: document.getElementById("envelopeScreen"),
+      hero: document.getElementById("heroScreen"),
+      letter: document.getElementById("letterScreen"),
+      video: document.getElementById("videoScreen"),
+      wish: document.getElementById("wishScreen"),
+      final: document.getElementById("finalScreen"),
+      endingVideo: document.getElementById("endingVideoScreen"),
+      black: document.getElementById("blackScreen")
+    };
+
+    const pinDots = document.getElementById("pinDots");
+    const keypad = document.getElementById("keypad");
+    const errorText = document.getElementById("errorText");
+    const backgroundMusic = document.getElementById("backgroundMusic");
+    const surpriseVideo = document.getElementById("surpriseVideo");
+    const endingVideo = document.getElementById("endingVideo");
+    const blowCandleButton = document.getElementById("blowCandleButton");
+    const wishOrb = document.getElementById("wishOrb");
+    const normalMusicVolume = 1;
+    const videoMusicVolume = .3;
+    let typedPassword = "";
+    let wishesArePlaying = false;
+    let endingTimer;
+
+    backgroundMusic.volume = normalMusicVolume;
+
+    function showScreen(screenName) {
+      Object.values(screens).forEach((screen) => screen.classList.remove("active"));
+      screens[screenName].classList.add("active");
+    }
+
+    function setContent() {
+      document.getElementById("polaroidCaption").textContent = `Happy Birthday, ${surprise.name}!`;
+      document.getElementById("envelopeName").textContent = surprise.nickname;
+      document.getElementById("dateMini").textContent = surprise.dateText;
+      document.getElementById("dateRevealText").textContent = surprise.dateText;
+      document.getElementById("heroTitle").textContent = surprise.heroTitle;
+      document.getElementById("heroSubtitle").textContent = surprise.heroSubtitle;
+      const passwordPhoto = document.getElementById("passwordPhoto");
+      const passwordPhotoFrame = document.getElementById("passwordPhotoFrame");
+      if (surprise.passwordPhoto) {
+        passwordPhoto.src = surprise.passwordPhoto;
+        passwordPhotoFrame.classList.add("has-custom-photo");
+      }
+      const video = document.getElementById("surpriseVideo");
+      if (surprise.surpriseVideo) {
+        video.src = surprise.surpriseVideo;
+      }
+      if (surprise.landscapePhoto) {
+        document.documentElement.style.setProperty("--landscape-image", `linear-gradient(90deg, rgba(0,0,0,.38), rgba(0,0,0,.2)), url("${surprise.landscapePhoto}")`);
+      }
+    }
+
+    function buildPasswordUi() {
+      pinDots.innerHTML = "";
+      for (let index = 0; index < surprise.password.length; index += 1) {
+        const dot = document.createElement("span");
+        dot.className = "pin-dot";
+        dot.textContent = "•";
+        pinDots.append(dot);
+      }
+
+      keypad.innerHTML = "";
+      ["1", "2", "3", "4", "5", "6", "7", "8", "9", "←", "0", "✓"].forEach((key) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "key";
+        button.textContent = key;
+        button.setAttribute("aria-label", key === "←" ? "Hapus" : key === "✓" ? "Buka" : `Angka ${key}`);
+        button.addEventListener("click", () => pressKey(key));
+        keypad.append(button);
+      });
+    }
+
+    function updateDots() {
+      [...pinDots.children].forEach((dot, index) => {
+        dot.classList.toggle("filled", index < typedPassword.length);
+      });
+    }
+
+    function pressKey(key) {
+      errorText.textContent = "";
+      if (key === "←") {
+        typedPassword = typedPassword.slice(0, -1);
+      } else if (key === "✓") {
+        checkPassword();
+        return;
+      } else if (typedPassword.length < surprise.password.length) {
+        typedPassword += key;
+      }
+      updateDots();
+      if (typedPassword.length === surprise.password.length) checkPassword();
+    }
+
+    function checkPassword() {
+      if (typedPassword === surprise.password) {
+        startBackgroundMusic();
+        showDateReveal();
+        return;
+      }
+      errorText.textContent = "Password belum cocok.";
+      typedPassword = "";
+      updateDots();
+      keypad.animate(
+        [{ transform: "translateX(0)" }, { transform: "translateX(-8px)" }, { transform: "translateX(8px)" }, { transform: "translateX(0)" }],
+        { duration: 260, easing: "ease" }
+      );
+    }
+
+    function startBackgroundMusic() {
+      backgroundMusic.volume = normalMusicVolume;
+      const playPromise = backgroundMusic.play();
+      if (playPromise) playPromise.catch(() => {});
+    }
+
+    function setMusicVolumeForVideo(isVideoPlaying) {
+      backgroundMusic.volume = isVideoPlaying ? videoMusicVolume : normalMusicVolume;
+    }
+
+    function showDateReveal() {
+      showScreen("dateReveal");
+      createDateParticles();
+      setTimeout(showBirthdayLoader, 5000);
+    }
+
+    function showBirthdayLoader() {
+      showScreen("birthdayLoader");
+      setTimeout(() => showScreen("envelope"), 3000);
+    }
+
+    function createDateParticles() {
+      const burst = document.getElementById("dateBurst");
+      const fireworks = document.getElementById("dateFireworks");
+      burst.innerHTML = "";
+      fireworks.innerHTML = "";
+      const colors = ["#fff3de", "#f8d9d4", "#f5c76a", "#ffffff", "#d9857d"];
+      for (let index = 0; index < 56; index += 1) {
+        const angle = Math.random() * Math.PI * 2;
+        const distance = 70 + Math.random() * 170;
+        const particle = document.createElement("span");
+        particle.className = "date-particle";
+        particle.style.setProperty("--x", `${Math.cos(angle) * distance}px`);
+        particle.style.setProperty("--y", `${Math.sin(angle) * distance}px`);
+        particle.style.setProperty("--size", `${5 + Math.random() * 13}px`);
+        particle.style.setProperty("--turn", `${Math.random() * 180}deg`);
+        particle.style.setProperty("--delay", `${Math.random() * .55}s`);
+        particle.style.setProperty("--color", colors[index % colors.length]);
+        particle.style.setProperty("--radius", Math.random() > .36 ? "50%" : "3px");
+        burst.append(particle);
+      }
+
+      for (let index = 0; index < 12; index += 1) {
+        const sparkle = document.createElement("span");
+        sparkle.className = "date-spark";
+        sparkle.style.setProperty("--x", `${12 + Math.random() * 76}%`);
+        sparkle.style.setProperty("--y", `${12 + Math.random() * 70}%`);
+        sparkle.style.setProperty("--delay", `${Math.random() * 3.8}s`);
+        sparkle.style.setProperty("--color", colors[index % colors.length]);
+        fireworks.append(sparkle);
+      }
+    }
+
+    function startCountdown() {
+      showScreen("wish");
+      clearBubbles();
+      playWishSequence();
+    }
+
+    function playSurpriseVideo() {
+      if (!surprise.surpriseVideo) {
+        startCountdown();
+        return;
+      }
+
+      surpriseVideo.currentTime = 0;
+      showScreen("video");
+      const playPromise = surpriseVideo.play();
+      if (playPromise) {
+        playPromise.catch(() => {
+          surpriseVideo.controls = true;
+        });
+      }
+    }
+
+    function finishSurpriseVideo() {
+      surpriseVideo.pause();
+      surpriseVideo.currentTime = 0;
+      setMusicVolumeForVideo(false);
+      startCountdown();
+    }
+
+    function clearBubbles() {
+      document.querySelectorAll(".bubble").forEach((bubble) => bubble.remove());
+    }
+
+    function playWishSequence() {
+      if (wishesArePlaying) return;
+
+      wishesArePlaying = true;
+      blowCandleButton.disabled = true;
+      wishOrb.disabled = true;
+      wishOrb.classList.add("is-playing");
+      clearBubbles();
+      const colors = ["#c84747", "#d7774f", "#d9b34f", "#63b87d", "#3ebfc0", "#7d72d1", "#cf6f9e"];
+
+      surprise.bubbleWishes.forEach((wish, index) => {
+        setTimeout(() => {
+          const bubble = document.createElement("div");
+          bubble.className = "bubble";
+          bubble.textContent = wish;
+          bubble.style.setProperty("--bubble", colors[index % colors.length]);
+          document.body.append(bubble);
+          setTimeout(() => bubble.remove(), 3300);
+        }, 650 + index * 1250);
+      });
+
+      setTimeout(() => {
+        clearBubbles();
+        wishesArePlaying = false;
+        blowCandleButton.disabled = false;
+        wishOrb.disabled = false;
+        wishOrb.classList.remove("is-playing");
+      }, 650 + surprise.bubbleWishes.length * 1250 + 2300);
+    }
+
+    function showFinalFireworks() {
+      showScreen("final");
+      const fireworks = document.getElementById("fireworks");
+      fireworks.innerHTML = "";
+      const palette = ["#ffe7a3", "#ffb25f", "#ffd8e2", "#e8f7ff", "#ffe376", "#ff7f9b", "#bdf7ff"];
+      for (let index = 0; index < 26; index += 1) {
+        const x = 8 + Math.random() * 84;
+        const y = 8 + Math.random() * 58;
+        const delay = Math.random() * 8;
+        const launch = 1.15 + Math.random() * .65;
+        const color = palette[index % palette.length];
+        const rocket = document.createElement("span");
+        rocket.className = "rocket";
+        rocket.style.setProperty("--x", `${x}%`);
+        rocket.style.setProperty("--c", color);
+        rocket.style.setProperty("--delay", `${delay}s`);
+        rocket.style.setProperty("--launch", `${launch}s`);
+        rocket.style.setProperty("--travel", `-${92 - y}vh`);
+        fireworks.append(rocket);
+
+        const firework = document.createElement("span");
+        firework.className = "firework";
+        firework.style.setProperty("--x", `${x}%`);
+        firework.style.setProperty("--y", `${y}%`);
+        firework.style.setProperty("--c", color);
+        firework.style.setProperty("--d", `${2.8 + Math.random() * 1.8}s`);
+        firework.style.setProperty("--delay", `${delay}s`);
+        firework.style.setProperty("--launch", `${launch}s`);
+        fireworks.append(firework);
+      }
+
+      clearTimeout(endingTimer);
+      endingTimer = setTimeout(playEndingVideo, 8000);
+    }
+
+    function playEndingVideo() {
+      backgroundMusic.pause();
+      backgroundMusic.currentTime = 0;
+      endingVideo.currentTime = 0;
+      showScreen("endingVideo");
+      const playPromise = endingVideo.play();
+      if (playPromise) {
+        playPromise.catch(() => {
+          endingVideo.controls = true;
+        });
+      }
+    }
+
+    function showBlackScreen() {
+      showScreen("black");
+      setTimeout(resetToPassword, 3000);
+    }
+
+    function resetToPassword() {
+      typedPassword = "";
+      errorText.textContent = "";
+      updateDots();
+      endingVideo.pause();
+      endingVideo.currentTime = 0;
+      showScreen("password");
+    }
+
+    setContent();
+    buildPasswordUi();
+    setTimeout(() => showScreen("password"), 1800);
+
+    document.getElementById("envelopeButton").addEventListener("click", () => showScreen("hero"));
+    document.getElementById("readLetterButton").addEventListener("click", () => showScreen("letter"));
+    document.getElementById("surpriseButton").addEventListener("click", playSurpriseVideo);
+    blowCandleButton.addEventListener("click", showFinalFireworks);
+    wishOrb.addEventListener("click", playWishSequence);
+    surpriseVideo.addEventListener("playing", () => setMusicVolumeForVideo(true));
+    surpriseVideo.addEventListener("pause", () => setMusicVolumeForVideo(false));
+    surpriseVideo.addEventListener("ended", finishSurpriseVideo);
+    document.getElementById("videoSkipButton").addEventListener("click", finishSurpriseVideo);
+    endingVideo.addEventListener("ended", showBlackScreen);
+    endingVideo.addEventListener("error", showBlackScreen, { once: true });
+
+    window.addEventListener("keydown", (event) => {
+      if (!screens.password.classList.contains("active")) return;
+      if (/^\d$/.test(event.key)) pressKey(event.key);
+      if (event.key === "Backspace") pressKey("←");
+      if (event.key === "Enter") pressKey("✓");
+    });
+  </script>
+</body>
+</html>
